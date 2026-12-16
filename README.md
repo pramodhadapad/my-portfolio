@@ -1,38 +1,34 @@
-# Pramod Hadapad — Data Engineering & Data Science Portfolio
+# Pramod Hadapad — Software QA Engineer & Manual Tester Portfolio
 
-> **Aspiring Data Engineer | Data Scientist**  
-> MCA Graduate (2024–2026) · Chetan Business School (CBS), Hubli, Karnataka, India
-
----
-
-## 📌 Overview
-This repository contains the source code for my personal portfolio website, designed to highlight my skills, projects, and learning journey in **Data Engineering**, **Database Management**, and **Data Science**.
-
-## 🛠️ Core Technical Focus
-- **Programming Languages**: Python, SQL, Oracle SQL, Java (Basics), C (Basics)
-- **Data Analysis & Processing**: Pandas, NumPy, Data Cleaning, Exploratory Data Analysis (EDA), Missing Value Handling, Feature Transformation
-- **Databases & Data Management**: Relational Database Design (1NF–3NF), Complex SQL Queries & Joins, Database Management (DBMS), MongoDB Atlas (Document & Vector Storage)
-- **Data Visualization & BI**: Microsoft Power BI, Interactive Dashboards, KPI Reporting, DAX Measures
-- **Developer Tools**: Git, GitHub, VS Code, Jupyter Notebooks, Azure Fundamentals, REST APIs
-
-## 🚀 Key Projects
-- **RepoChat — Vector Search & RAG Data Pipeline**: End-to-end vector retrieval pipeline with MongoDB Atlas Vector Search, file chunking, and embedding generation.
-- **Placement Cell Database & Analytics System**: Relational schema design (3NF), complex SQL queries, and reporting views to track placement metrics.
-- **Smart Phonebook Search & Batch ETL**: Trie prefix indexing, Levenshtein fuzzy matching, and batch CSV data ingestion with schema validation.
-- **Power BI Business & Academic Analytics Dashboard**: Interactive multi-table dashboards, DAX measures, and KPI tracking.
-- **Python Financial & Analytical Computation Tool**: Modular Python numerical program with input validation and statistical logic.
-
-## 📜 Certifications
-- **Power BI Micro Course** — Skill Course
-- **Data Analytics Certification** — NoviTech
-- **Microsoft Azure Fundamentals** — Microsoft Elevate × CBS
-- **AI & Machine Learning Fundamentals** — Metvy × CBS Hubli
-- **UI MasterLine Competition** — CBS Hubli
+> **Software QA Engineer | Manual Tester | MCA Graduate (2026)**  
+> Chetan Business School (CBS), Hubli, Karnataka, India
 
 ---
 
-## 🌐 Contact
-- **Email**: pramodh5555@gmail.com
-- **LinkedIn**: [linkedin.com/in/pramod-hadapad](https://linkedin.com/in/pramod-hadapad-287627224)
+## Overview
+Personal portfolio showcasing foundational knowledge, hands-on academic project testing exposure, and interactive QA demonstrations in **Manual Testing**, **Test Case Design**, **Bug Reporting**, **API Testing (Postman)**, and **Oracle SQL**.
+
+## Core QA Focus
+- **Manual & Black Box Testing**: Functional Testing, Regression Testing, Smoke & Sanity Testing, UAT, Exploratory Testing
+- **Test Design & Documentation**: Test Case Design & Execution, Boundary Value Analysis (BVA), Equivalence Partitioning (EP), Bug Reporting & Defect Tracking, Test Summary Reports
+- **Process & Lifecycle**: SDLC & STLC, Defect Life Cycle, Agile / Scrum
+- **API & Database Verification**: API Testing (Postman), Oracle SQL (DDL, DML, DCL, TCL, DQL)
+
+## Practical QA Exposure
+- **RepoChat — AI-Powered Repository Chat SaaS** (`https://repochat-ai.vercel.app`): Manual functional testing, repository loading validation, invalid URL & empty input testing, file exploration testing, intent classification bug identification & resolution, and post-deployment verification.
+- **AI Smart Lock**: Positive and negative facial recognition testing and Telegram alert trigger verification.
+- **Placement Cell System**: Role-based workflow validation and Oracle SQL constraint/eligibility checks.
+
+## Interactive Portfolio Features
+- Hero QA Verification Console (Smoke Suite execution animation, Postman API assertion sample, Oracle SQL integrity check)
+- Interactive Bug Lifecycle State Machine (`New → Open → Assigned → Fixed → Retesting → Verified → Closed`)
+- Interactive Test Execution Simulator (`Not Run → In Progress → Passed / Failed`)
+- Interactive Boundary Value Analysis (BVA) & Equivalence Partitioning (EP) Demo
+- Sample Test Case Explorer & Sample Bug Report Explorer (clearly marked as demonstration samples)
+- 7-Stage Testing Workflow Explorer & Downloadable QA Resume (`assets/Pramod_Hadapad_QA_Resume.pdf`)
+
+## Contact
+- **Email**: Pramodhadapad.pramod@gmail.com
+- **LinkedIn**: [linkedin.com/in/pramod-hadapad-287627224](https://linkedin.com/in/pramod-hadapad-287627224)
 - **GitHub**: [github.com/pramodhadapad](https://github.com/pramodhadapad)
-- **Location**: Hubli / Vijaypur, Karnataka, India
+- **Location**: Karnataka, India (Hubli / Bijapur)
